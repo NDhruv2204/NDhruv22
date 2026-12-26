@@ -1,0 +1,6 @@
+Timestamp,Temperature,Humidity,Status
+2026-12-26T22:55:30,33,47,Turn on cooling
+2026-12-26T22:55:33,32,72,Turn on cooling
+2026-12-26T22:55:36,21,66,Room is comfortable
+2026-12-26T22:55:39,30,65,Room is comfortable
+2026-12-26T22:55:42,21,42,Room is comfortable
